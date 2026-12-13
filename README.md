@@ -109,4 +109,4 @@ llm-pretrain-from-scratch/
 - [x] Step 2: 从零训练 16K BPE 分词器与构建 `memmap` 数据集
 - [x] Step 3: 完成 123M Base 模型预训练与复盘
 - [x] Step 4: SFT 指令微调（变成对话助手）
-- [ ] Step 5: 开设 Encoder-Decoder 从零手写翻译模型分支
+- [ ] Step 5: 多视角 3D 感知与 Query Cross-Attention 架构探索（已迁至独立私有仓库推进）
