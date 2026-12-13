@@ -20,7 +20,8 @@ llm-pretrain-from-scratch/
 ├── .gitignore
 ├── README.md
 └── notebooks/
-    └── pretrain_123m_colab.ipynb   # Google Colab A100 80GB 从零预训练完整 Notebook
+    ├── pretrain_123m_colab.ipynb   # Stage 1：Google Colab A100 80GB 从零预训练（Base 模型）
+    └── sft_123m_colab.ipynb        # Stage 2：加载 ckpt_latest.pt 进行中文指令微调（SFT 对话助手）
 ```
 
 ## 训练日志与复盘记录
